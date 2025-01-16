@@ -1,0 +1,116 @@
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Regular.ttf);
+    font-weight: normal;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Bold.ttf);
+    font-weight: weight;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-ExtraBold.ttf);
+    font-weight: 1000;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Black.ttf);
+    font-weight: 1100;
+}
+
+
+@font-face {
+    font-family: Quicksand;
+    src: url(../fonts/Quicksand/static/Quicksand-Regular.ttf);
+    font-weight: normal;
+}
+@font-face {
+    font-family: Quicksand;
+    src: url(../fonts/Quicksand/static/Quicksand-Bold.ttf);
+    font-weight: bold;
+}
+
+
+:root {
+    --primary-light: #f4eef6;
+    --primary-dark: #141414;
+    --details-light: #933dc9;
+    --details-dark: #53118f;
+    --header-dark: #000000;
+    --header-light: #fbfaee;
+    --text-dark: #242424;
+    --text-light: #fbfaee;
+    --footer-bg: #1e1b1e;
+    --nav-srollable-bg: #141414db;
+}
+
+body, section, article {
+    position: relative;
+    color: var(--text-light);
+    font-family: Quicksand;
+    text-decoration: none;
+}
+#services {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+#services h2 {
+    font-family: LeagueSpartan;
+    font-size: 3em;
+    font-weight: bold;
+    padding-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid;
+    border-image: linear-gradient(90deg, var(--details-light) 50%, var(--primary-dark)) 1;
+    padding-top: 30px;
+}
+#services h3 {
+    font-size: 1.4em;
+    font-weight: bold;
+    padding-top: 20px;
+    padding-bottom: 0px;
+}
+#services p {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    margin: 0 auto;
+}
+#services .block-header {
+    font-weight: bold;
+    text-decoration: underline;
+}
+#services a {
+    padding: 15px 25px;
+    background: var(--details-light);
+    color: var(--text-light);
+    font-size: 1.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin: 10px auto;
+    max-width: 220px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+#services a:hover {
+    background: var(--details-dark);
+    transition: all 0.3s ease;
+}
+#services .bigger {
+    font-size: 1.1em;
+    padding-top: 5px;
+    padding-bottom: 3px;
+}
+#services .details-underline {
+    border-bottom: solid 2px var(--details-light);
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    #services h2 {
+        font-size: 2em;
+    }
+}

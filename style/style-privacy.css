@@ -1,0 +1,106 @@
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Regular.ttf);
+    font-weight: normal;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Bold.ttf);
+    font-weight: weight;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-ExtraBold.ttf);
+    font-weight: 1000;
+}
+@font-face {
+    font-family: LeagueSpartan;
+    src: url(../fonts/League_Spartan/static/LeagueSpartan-Black.ttf);
+    font-weight: 1100;
+}
+
+
+@font-face {
+    font-family: Quicksand;
+    src: url(../fonts/Quicksand/static/Quicksand-Regular.ttf);
+    font-weight: normal;
+}
+@font-face {
+    font-family: Quicksand;
+    src: url(../fonts/Quicksand/static/Quicksand-Bold.ttf);
+    font-weight: bold;
+}
+
+:root {
+    --primary-light: #f4eef6;
+    --primary-dark: #141414;
+    --details-light: #933dc9;
+    --details-dark: #53118f;
+    --header-dark: #000000;
+    --header-light: #fbfaee;
+    --text-dark: #242424;
+    --text-light: #fbfaee;
+    --footer-bg: #1e1b1e;
+    --nav-srollable-bg: #141414db;
+}
+
+article {
+    position: relative;
+    display: flex;
+    background: var(--primary-light);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    max-width: 1000px;
+    margin: 25px;
+}
+
+#privacy-policy {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+#cookie-files {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+article h1, article h2 {
+    font-weight: bold;
+    color: var(--header-dark);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+article h1 {
+    font-family: LeagueSpartan;
+    font-size: 1.8em;
+    margin: 20px 0 10px 0;
+}
+article h2 {
+    font-family: Quicksand;
+    font-size: 1.3em;
+    padding: 15px 0 8px 0;
+}
+article p {
+    color: var(--text-dark);
+    font-family: Quicksand;
+    font-weight: normal;
+    font-size: 1em;
+    text-decoration: none;
+}
+article span {
+    font-family: Quicksand;
+    font-size: 1em;
+    font-weight: normal;
+    color: var(--primary-dark);
+}
+
+@media (min-width: 830px) {
+    .gap {
+        height: 72px;
+    }
+}
