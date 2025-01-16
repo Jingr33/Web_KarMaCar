@@ -30,18 +30,18 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         try {
             $mail->isSMTP();                                
-            $mail->Host       = '';         
+            $mail->Host       = 'smtp.gmail.com';         
             $mail->SMTPAuth   = true;                       
-            $mail->Username   = '';         
-            $mail->Password   = '';                   
+            $mail->Username   = 'karmacarcz@gmail.com';         
+            $mail->Password   = 'gslbxqjvlhcfeaey';                   
             $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
             $mail->Port       = 587;
             
             $mail->CharSet = "UTF-8";
             $mail->Encoding = "base64";
         
-            $mail->setFrom("");
-            $mail->addAddress("");
+            $mail->setFrom("karmacarcz@gmail.com");
+            $mail->addAddress("karmacarcz@gmail.com");
             $mail->Subject = 'Zpráva z kontaktního formuláře karmacar.cz';
             $mail->Body    = "Jméno: {$name}\nEmail: {$email}\nTelefon: {$tel}\n\n{$message}\n\nEmail poslán z kontaktního formuláře na karmacar.cz.";
         
