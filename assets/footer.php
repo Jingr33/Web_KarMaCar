@@ -17,7 +17,7 @@
                 </a>
             </div>
             <div id="footer-logo-des" class="row">
-                <h4>Design car studio</h4>
+                <h4>Design studio</h4>
             </div>
         </div>
         <div class="col-12 col-xl-7" id="footer-map">

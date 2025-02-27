@@ -29,40 +29,53 @@
             </section>
 
             <section id="company-descrip">
-                <h2>Car design studio</h2>
+                <h2>Design studio</h2>
                 <span>OLOMOUC A OKOLÍ</span>
                 <p>
-                Děláme, co nás baví a děláme to precizně. Každé auto je pro nás jedinečné, a proto si zaslouží profesionální a kvalitní přístup.
+                Děláme, co nás baví a děláme to precizně. Každý projekt je pro nás jedinečný, a proto si zaslouží profesionální a kvalitní přístup.
                 </p>
                 <a href="#landing-services" class="button-second-dark">Zjistit více</a>
             </section>
 
             <section id="additional-services" class="row">
-                <div class="only-wide-custom">
-                    <div class="col">
-                        <img src="./pictures/pickup_service_icon.png" alt="Pickup service icon">
-                        <h2>Pick-up servis</h2>
-                        <div id="services"></div>
-                        <p>
-                        Víme, jak cenný je váš čas. Vaše auto vyzvedneme, polepíme a dovezeme zpět K Vám. (Olomouc a okolí)
-                        </p>
+                <div class="row only-wide-custom">
+                    <div class="d-none d-lg-flex col-lg-3 add-serv-arrow">
+                        <div>Auta</div>
                     </div>
-                    <div class="col">
-                        <img src="./pictures/konz_des_icon.png" alt="Konzultace designu icon">
-                        <h2>Konzultace designu</h2>
-                        <p>
-                        Společně s Vámi vytvoříme návrh designu, který bude odpovídat Vašim požadavkům a představám, ať už jde o detaily či větší motivy.
-                        </p>
-                    </div>
-                    <div class="col">
-                        <img src="./pictures/mob_pol_icon.png" alt="Mobilní polepy icon">
-                        <h2>Mobilní polepy</h2>
-                        <p>
-                        V případě firemních, reklamních či dle domluvy jiných polepů, provedeme polepení přímo u Vás.
-                        </p>
+                    <div class="col-12 col-lg-9 flex-direction-column">
+                        <div class="d-lg-none row add-serv-header">
+                            Auta
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <img src="./pictures/pickup_service_icon.png" alt="Pickup service icon">
+                                <h2>Pick-up servis</h2>
+                                <div id="services"></div>
+                                <p>
+                                Víme, jak cenný je váš čas. Vaše auto vyzvedneme, polepíme a dovezeme zpět K Vám. (Olomouc a okolí)
+                                </p>
+                            </div>
+                            <div class="col">
+                                <img src="./pictures/konz_des_icon.png" alt="Konzultace designu icon">
+                                <h2>Konzultace designu</h2>
+                                <p>
+                                Společně s Vámi vytvoříme návrh designu, který bude odpovídat Vašim požadavkům a představám, ať už jde o detaily či větší motivy.
+                                </p>
+                            </div>
+                            <div class="col">
+                                <img src="./pictures/mob_pol_icon.png" alt="Mobilní polepy icon">
+                                <h2>Mobilní polepy</h2>
+                                <p>
+                                V případě firemních, reklamních či dle domluvy jiných polepů, provedeme polepení přímo u Vás.
+                                </p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="only-thin-custom">
+                <div class="row flex-direction-column only-thin-custom">
+                    <div class="row add-serv-header add-serv-header-sm">
+                        Auta
+                    </div>
                     <div class="row">
                         <div class="col-12">
                             <img src="./pictures/pickup_service_icon.png" alt="Pickup service icon">
@@ -75,6 +88,60 @@
                         <div class="col-12">
                             <img src="./pictures/mob_pol_icon.png" alt="Mobilní polepy icon">
                         <h2>Mobilní polepy</h2>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="row only-wide-custom reverse-col">
+                    <div class="d-none d-lg-flex col-lg-3 add-serv-arrow clip-path-reverse order-2">
+                        <div>Domácnosti a provozovny</div>
+                    </div>
+                    <div class="col-12 col-lg-9 flex-direction-column order-1">
+                        <div class="d-lg-none row add-serv-header">
+                            Domácnoti a provozovny
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <img src="./pictures/mobil_cr_icon.png" alt="Mobilní po celé ČR icon">
+                                <h2>Mobilní po celé ČR</h2>
+                                <div id="services"></div>
+                                <p>
+                                Dojedeme za Vámi kamkoliv. Vše domluvíme po telefonu a následně přijedeme už jen na na samotnou instalaci.
+                                </p>
+                            </div>
+                            <div class="col">
+                                <img src="./pictures/service247_icon.png" alt="Servise 24/7 icon">
+                                <h2>Servis 24/7</h2>
+                                <p>
+                                Díky časové flexibilitě se Vám dokážeme přizpůsobit, abychom nenarušili chod domova či firmy.
+                                </p>
+                            </div>
+                            <div class="col">
+                                <img src="./pictures/wide_range_icon.png" alt="Široký sortiment icon">
+                                <h2>Široký sortiment</h2>
+                                <p>
+                                Nabízíme opravdu velký výběr interiérových dekorových i okenních fólií s různými vlastnostmi.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row flex-direction-column only-thin-custom">
+                    <div class="row add-serv-header add-serv-header-sm">
+                        Domácnosti a provozovny
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <img src="./pictures/mobil_cr_icon.png" alt="Mobilní po celé ČR icon">
+                            <h2>Mobilní po celé ČR</h2>
+                        </div>
+                        <div class="col-12">
+                            <img src="./pictures/service247_icon.png" alt="Servise 24/7 icon">
+                            <h2>Servis 24/7</h2>
+                        </div>
+                        <div class="col-12">
+                            <img src="./pictures/wide_range_icon.png" alt="Široký sortiment icon">
+                        <h2>Široký sortiment</h2>
                     </div>
                     </div>
                 </div>

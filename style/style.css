@@ -34,7 +34,7 @@
 :root {
     --primary-light: #f4eef6;
     --primary-dark: #141414;
-    --details-light: #933dc9;
+    --details-light: rgb(147, 61, 201);
     --details-dark: #53118f;
     --header-dark: #000000;
     --header-light: #fbfaee;
@@ -110,6 +110,12 @@ body {
 }
 .scroll-margin {
     scroll-margin-top: 100px;
+}
+.flex-direction-row {
+    flex-direction: row;
+}
+.flex-direction-column {
+    flex-direction: column;
 }
 
 

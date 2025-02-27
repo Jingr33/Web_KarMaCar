@@ -119,14 +119,14 @@
                     $price_list_data = [
                         "header" => ["Polep na osobní vozidlo", "Polep na dodávku"],
                         "content" => [$add_stickers_pers_car, $add_stickers_delivery_car],
-                        "additional_text" => ["Grafické práce 500 Kč/hod.", "<i>V případě polepu více vozidel individuální (množstevní) sleva.", "Ceny jsou uvedeny bez DPH.</i>"], 
+                        "additional_text" => ["Grafické práce 500 Kč/hod.", "<i>V případě polepu více vozidel individuální (množstevní) sleva.", "Ceny jsou uvedeny včetně DPH.</i>"], 
                     ];
                     require "./assets/price_list_structure.php"
                     ?>
                 </div>
 
                 <div class="row">
-                    <h2>Polep interiéru</h2>
+                    <h2>Polep interiéru vozidla</h2>
                     <?php
                     $price_list_data = [
                         "header" => [],
