@@ -89,13 +89,14 @@
                 ?>
 
                 <section id="price-list">
+
                 <div class="row">
-                    <h2>Tonování autoskel</h2>
+                    <h2>Reklamní polepy</h2>
                     <?php
                     $price_list_data = [
-                        "header" => ["Zadní část vozu", "Dále nabízíme"],
-                        "content" => [$glass_tinting_back, $glass_tinting_others],
-                        "additional_text" => ["<i>Zadní částí vozu se rozumí tónování autoskel od B sloupku dozadu včetně pátých dveří (bez předních bočních oken a čelního skla).</i>", "Veškeré tónování autoskel je provedeno s atestem dle platných vyhlášek.", "Keramické prémiové fólie jsou za příplatek."], 
+                        "header" => ["Polep na osobní vozidlo", "Polep na dodávku"],
+                        "content" => [$add_stickers_pers_car, $add_stickers_delivery_car],
+                        "additional_text" => ["Grafické práce 500 Kč/hod.", "<i>V případě polepu více vozidel individuální (množstevní) sleva.", "Ceny jsou uvedeny včetně DPH.</i>"], 
                     ];
                     require "./assets/price_list_structure.php"
                     ?>
@@ -114,24 +115,24 @@
                 </div>
 
                 <div class="row">
-                    <h2>Reklamní polepy</h2>
-                    <?php
-                    $price_list_data = [
-                        "header" => ["Polep na osobní vozidlo", "Polep na dodávku"],
-                        "content" => [$add_stickers_pers_car, $add_stickers_delivery_car],
-                        "additional_text" => ["Grafické práce 500 Kč/hod.", "<i>V případě polepu více vozidel individuální (množstevní) sleva.", "Ceny jsou uvedeny včetně DPH.</i>"], 
-                    ];
-                    require "./assets/price_list_structure.php"
-                    ?>
-                </div>
-
-                <div class="row">
                     <h2>Polep interiéru vozidla</h2>
                     <?php
                     $price_list_data = [
                         "header" => [],
                         "content" => [$interior_sticker],
                         "additional_text" => [],
+                    ];
+                    require "./assets/price_list_structure.php"
+                    ?>
+                </div>
+
+                <div class="row">
+                    <h2>Tonování autoskel</h2>
+                    <?php
+                    $price_list_data = [
+                        "header" => ["Zadní část vozu", "Dále nabízíme"],
+                        "content" => [$glass_tinting_back, $glass_tinting_others],
+                        "additional_text" => ["<i>Zadní částí vozu se rozumí tónování autoskel od B sloupku dozadu včetně pátých dveří (bez předních bočních oken a čelního skla).</i>", "Veškeré tónování autoskel je provedeno s atestem dle platných vyhlášek.", "Keramické prémiové fólie jsou za příplatek."], 
                     ];
                     require "./assets/price_list_structure.php"
                     ?>

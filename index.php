@@ -151,13 +151,38 @@
                 <div class="only-wide">
                     <div class="row">
                         <div class="col-8 land-serv-img">
-                            <img src="./pictures/lp_TAS.png" alt="Tonování autoskel a světel" />
+                            <img src="./pictures/lp_household_stickers.png" alt="Polep domácností a provozoven">
                         </div>
                         <div class="col-4 land-serv-content">
-                            <h2>TÓNOVÁNÍ AUTOSKEL A SVĚTEL</h2>
+                            <h2>POLEP DOMÁCNOSTÍ</h2>
                             <p>
-                                Chtěli byste získat více soukromí, ochránit se proti slunci a zamezit přehřívání interiéru či Vašemu vozu dodat styl? To vše budete mít díky tónovaným sklům.                            </p>
-                            <a href="sluzby#autoskla-svetla" class="button-second-dark">Zjistit více</a>
+                            Rychle a jednoduše změníme vzhled vašeho nábytku nebo kuchyňské linky bez zbytečné rekonstrukce pomocí různých variant folií. Dodáme soukromí a ochranu před sluncem či zlepšíme tepelně-izolační vlastnosti okenními fóliemi.                            </p>
+                            <a href="sluzby#domacnosti-provozovny" class="button-second-dark">Zjistit více</a>
+                        </div>
+                    </div>
+                    <div class="row reverse-order">
+                        <div class="col-8 land-serv-img">
+                            <img src="./pictures/lp_bussiness_stickers.jpg" alt="Polep domácností a provozoven">
+                        </div>
+                        <div class="col-4 land-serv-content">
+                            <h2>POLEP PROVOZOVEN</h2>
+                            <p>
+                            Zkrášlíme interiér nebo zviditelníme Vaše prostory dekorovými fóliemi či tištěnou reklamou. Nabízíme i velký sortiment atestovaných okenních fólií, ať už protislunečních, zrcadlových, designových tak i bezpečnostních.                            </p>
+                            <a href="sluzby#domacnosti-provozovny" class="button-second-dark">Zjistit více</a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-8 land-serv-img">
+                            <img src="./pictures/lp_RP.PNG" alt="Reklamní polepy">
+                        </div>
+                        <div class="col-4 land-serv-content">
+                            <h2>REKLAMNÍ POLEPY</h2>
+                            <p>
+                                Vaše značka si zaslouží být vidět.
+                                </br>
+                                Proměňte své firemní vozidlo v efektivní reklamní nástroj pomocí profesionálního polepu.
+                            </p>
+                            <a href="sluzby#reklamni-polepy" class="button-second-dark">Zjistit více</a>
                         </div>
                     </div>
                     <div class="row reverse-order">
@@ -186,20 +211,6 @@
                     </div>
                     <div class="row reverse-order">
                         <div class="col-8 land-serv-img">
-                            <img src="./pictures/lp_RP.PNG" alt="Reklamní polepy">
-                        </div>
-                        <div class="col-4 land-serv-content">
-                            <h2>REKLAMNÍ POLEPY</h2>
-                            <p>
-                                Vaše značka si zaslouží být vidět.
-                                </br>
-                                Proměňte své firemní vozidlo v efektivní reklamní nástroj pomocí profesionálního polepu.
-                            </p>
-                            <a href="sluzby#reklamni-polepy" class="button-second-dark">Zjistit více</a>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-8 land-serv-img">
                             <img src="./pictures/lp_PI.PNG" alt="Polep interiéru" />
                         </div>
                         <div class="col-4 land-serv-content">
@@ -210,30 +221,50 @@
                             <a href="sluzby#polep-interieru" class="button-second-dark">Zjistit více</a>
                         </div>
                     </div>
-                    <div class="row reverse-order">
+                    <div class="row">
                         <div class="col-8 land-serv-img">
-                            <img src="./pictures/lp_PDP.PNG" alt="Polep domácností a provozoven">
+                            <img src="./pictures/lp_TAS.png" alt="Tonování autoskel a světel" />
                         </div>
                         <div class="col-4 land-serv-content">
-                            <h2>POLEP DOMÁCNOSTÍ A PROVOZOVEN</h2>
+                            <h2>TÓNOVÁNÍ AUTOSKEL A SVĚTEL</h2>
                             <p>
-                                Rychle a jednoduše změníme vzhled vašeho nábytku pomocí mnoha variant barevných folií.
-                                Dodáme soukromí či ochranu před sluncem tónováním oken. 
-                                Zviditelníme Vaši výlohu reklamním polepem.
-                            </p>
-                            <a href="sluzby#domacnosti-provozovny" class="button-second-dark">Zjistit více</a>
+                                Chtěli byste získat více soukromí, ochránit se proti slunci a zamezit přehřívání interiéru či Vašemu vozu dodat styl? To vše budete mít díky tónovaným sklům.                            </p>
+                            <a href="sluzby#autoskla-svetla" class="button-second-dark">Zjistit více</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="only-thin">
                     <div class="card">
-                        <img src="./pictures/lp_TAS.png" alt="Tónování autoskel a světel" class="card-img-top">
+                        <img src="./pictures/lp_household_stickers.png" alt="Polep domácností a provozoven" class="card-img-top">
                         <div class="card-body">
-                            <h2 class="card-title">TÓNOVÁNÍ AUTOSKEL A SVĚTEL</h2>
+                            <h2 class="card-title">POLEP DOMÁCNOSTÍ</h2>
                             <p class="card-text">
-                                Chtěli byste získat více soukromí, ochránit se proti slunci a zamezit přehřívání interiéru či Vašemu vozu dodat styl? To vše budete mít díky tónovaným sklům.                            </p>
-                            <a href="sluzby#autoskla-svetla" class="card-link button-second-dark">Zjistit více</a>
+                                Rychle a jednoduše změníme vzhled vašeho nábytku nebo kuchyňské linky bez zbytečné rekonstrukce pomocí různých variant folií. Dodáme soukromí a ochranu před sluncem či zlepšíme tepelně-izolační vlastnosti okenními fóliemi.                            </p>
+                            </p>
+                            <a href="sluzby#domacnosti-provozovny" class="card-link button-second-dark">Zjistit více</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="./pictures/lp_bussiness_stickers.jpg" alt="Polep domácností a provozoven" class="card-img-top">
+                        <div class="card-body">
+                            <h2 class="card-title">POLEP PROVOZOVEN</h2>
+                            <p class="card-text">
+                                Zkrášlíme interiér nebo zviditelníme Vaše prostory dekorovými fóliemi či tištěnou reklamou. Nabízíme i velký sortiment atestovaných okenních fólií, ať už protislunečních, zrcadlových, designových tak i bezpečnostních.                            </p>
+                            </p>
+                            <a href="sluzby#domacnosti-provozovny" class="card-link button-second-dark">Zjistit více</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="./pictures/lp_RP.PNG" alt="Reklamní polepy" class="card-img-top">
+                        <div class="card-body">
+                            <h2 class="card-title">REKLAMNÍ POLEPY</h2>
+                            <p class="card-text">
+                                Vaše značka si zaslouží být vidět.
+                                </br>
+                                Proměňte své firemní vozidlo v efektivní reklamní nástroj pomocí profesionálního polepu.
+                            </p>
+                            <a href="sluzby#reklamni-polepy" class="card-link button-second-dark">Zjistit více</a>
                         </div>
                     </div>
                     <div class="card">
@@ -255,18 +286,6 @@
                                 </div>
                     </div>
                     <div class="card">
-                        <img src="./pictures/lp_RP.PNG" alt="Reklamní polepy" class="card-img-top">
-                        <div class="card-body">
-                            <h2 class="card-title">REKLAMNÍ POLEPY</h2>
-                            <p class="card-text">
-                                Vaše značka si zaslouží být vidět.
-                                </br>
-                                Proměňte své firemní vozidlo v efektivní reklamní nástroj pomocí profesionálního polepu.
-                            </p>
-                            <a href="sluzby#reklamni-polepy" class="card-link button-second-dark">Zjistit více</a>
-                        </div>
-                    </div>
-                    <div class="card">
                         <img src="./pictures/lp_PI.PNG" alt="Polep interiéru" class="card-img-top">
                         <div class="card-body">
                             <h2 class="card-title">POLEP INTERIÉRU VOZIDLA</h2>
@@ -277,17 +296,14 @@
                         </div>
                     </div>
                     <div class="card">
-                        <img src="./pictures/lp_PDP.PNG" alt="Polep domácností a provozoven" class="card-img-top">
+                        <img src="./pictures/lp_TAS.png" alt="Tónování autoskel a světel" class="card-img-top">
                         <div class="card-body">
-                            <h2 class="card-title">POLEP DOMÁCNOSTÍ A PROVOZOVEN</h2>
+                            <h2 class="card-title">TÓNOVÁNÍ AUTOSKEL A SVĚTEL</h2>
                             <p class="card-text">
-                                Rychle a jednoduše změníme vzhled vašeho nábytku pomocí mnoha variant barevných folií.
-                                Dodáme soukromí či ochranu před sluncem tónováním oken. 
-                                Zviditelníme Vaši výlohu reklamním polepem.
-                            </p>
-                            <a href="sluzby#domacnosti-provozovny" class="card-link button-second-dark">Zjistit více</a>
+                                Chtěli byste získat více soukromí, ochránit se proti slunci a zamezit přehřívání interiéru či Vašemu vozu dodat styl? To vše budete mít díky tónovaným sklům.                            </p>
+                            <a href="sluzby#autoskla-svetla" class="card-link button-second-dark">Zjistit více</a>
                         </div>
-                    </div>
+                    </div>  
                 </div>
             </section>
             </article>

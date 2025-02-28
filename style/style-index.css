@@ -370,8 +370,10 @@ body {
     #landing-services .land-serv-content {
         display: flex;
         flex-direction: column;
+        
         padding: 20px 50px 40px 50px;
         justify-content: center;
+        height: fit-content;
         align-items: center;
         text-align: center;
         height: 100%;
@@ -424,6 +426,12 @@ body {
     }
 }
 
+@media (min-width: 830px) and (max-width: 900px) {
+    #landing-services .land-serv-content {
+        padding: 20px 15px 40px 15px;
+        ;
+    }
+}
 @media (min-width: 1100px) {
     #landing-video .overlay h2 {
         font-size: 2.5em;

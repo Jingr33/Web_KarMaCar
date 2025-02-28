@@ -40,11 +40,14 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^(.*)$ /$1.php
 
-RewriteRule sluzby services.php [NC]
-RewriteRule onas about_us.php [NC]
-RewriteRule kontakty contact.php [NC]
-RewriteRule cenik price_list.php [NC]
-RewriteRule domu index.php [NC]
-RewriteRule ochrana-osobnich-udaju-cookies privacy.php [NC]
+RewriteRule sluzby/?$ services.php [NC]
+RewriteRule sluzby/vozidla/?$ services/vehicles.php [NC]
+RewriteRule sluzby/interiery/?$ services/interiors.php [NC]
+RewriteRule interiery/?$ interiors.php [NC]
+RewriteRule onas/?$ about_us.php [NC]
+RewriteRule kontakty/?$ contact.php [NC]
+RewriteRule cenik/?$ price_list.php [NC]
+RewriteRule domu/?$ index.php [NC]
+RewriteRule ochrana-osobnich-udaju-cookies privacy.php/?$ [NC]
 
 ErrorDocument 404 /error-page.php
