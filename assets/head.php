@@ -17,8 +17,7 @@
     <meta property="og:url" content="https://karmacar.cz" />
     <meta property="og:type" content="website" />
 
-    <!-- <base href="localhost/"> -->
-
+    
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="karmacar.cz">
     <meta property="twitter:url" content="https://karmacar.cz">
@@ -26,12 +25,9 @@
     <meta name="twitter:description" content="Vytvořte si s námi jedinečný vzhled Vašeho vozidla nebo motorky pomocí našich barevných folií nebo polepů s vlastním designem.">
     <meta name="twitter:image" content="https://karmacar.cz/pictures/og_tag.jpg">
     
-    <!-- <?php 
-    $basePath = str_replace($_SERVER['DOCUMENT_ROOT'], '', __DIR__);
-    ?>
-    <base href="<?= $basePath ?>/">
-    <?php foreach ($styles as $one_style): ?> -->
-        <link rel="stylesheet" href="/karmacar/style/<?=$one_style?>" type="text/css" />
+    <base href="https://karmacar.cz/">
+    <?php foreach ($styles as $one_style): ?>
+        <link rel="stylesheet" href="/style/<?=$one_style?>" type="text/css" />
     <?php endforeach; ?>
     <?php 
     if (isset($link)) {

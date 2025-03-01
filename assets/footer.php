@@ -40,13 +40,13 @@
                         <span class="px-3">+420&nbsp;601&nbsp;030&nbsp;035</span>
                     </div>
                     <div class="row">
-                        <a href="kontakty#contact-form" class="button-main">Napište nám!</a>
+                        <a href="/kontakty#contact-form" class="button-main">Napište nám!</a>
                     </div>
                 </div>
             </div>
         </div>
         <div class="col-12" id="small-footer-contact">
-            <a href="kontakty#contact-form" class="button-main">Napište nám!</a>
+            <a href="/kontakty#contact-form" class="button-main">Napište nám!</a>
         </div>
     </div>
 </footer>
@@ -58,9 +58,9 @@
     </div>
     <div class="col text-right">
         <span>
-            <a href="ochrana-osobnich-udaju-cookies">Ochrana osobních údajů</a>
+            <a href="/ochrana-osobnich-udaju-cookies">Ochrana osobních údajů</a>
             a
-            <a href="ochrana-osobnich-udaju-cookies#cookie">cookies</a>
+            <a href="/ochrana-osobnich-udaju-cookies#cookie">cookies</a>
             (EU)
         </span>
     </div>

@@ -34,22 +34,18 @@
                 <section id="services">
                     <?php
                     $service_data = [
-                        "id" => "autoskla-svetla",
+                        "id" => "reklamni-polepy",
+                        "header1" => "Reklamní polepy",
 
-                        "header1" => "Tónování autoskel a světel",
+                        "p" => ["Naše společnost nabízí špičkové služby v oblasti reklamního polepu firemních automobilů a dodávek. Potřebujete-li jednoduchý a čistý design či komplexní grafiku, díky našim službám budou Vaše vozidla vynikat na každé cestě.", "Nabízíme realizaci polepu včetně vytvoření designu nebo polep Vaší stávající reklamy.", "Vaše firemní vozidlo se stane mobilním billboardem, který propaguje vaši značku 24 hodin denně, 7 dní v týdnu. Dobře navržený polep přitahuje pozornost a zvyšuje povědomí o Vaší značce kamkoliv Vaše vozidla pojedou.", "Polep je snadno odstranitelný nebo vyměnitelný, což vám umožňuje měnit design podle potřeby bez poškození povrchu vozidla.", "Orientační ceny jednotlivých balíčků uvidíte v našem ceníku, samozřejmě vše se řeší individuálně pro Vaši spokojenost. Můžete využít i našich možností pick-up servisu či mobilních polepů, kdy polep Vašeho vozového parku zrealizujeme i přímo u Vás."],
 
-                        "p" => ["Hledáte způsob, jak zvýšit komfort a bezpečnost vašeho vozidla? Naše profesionální tónování autoskel je přesně to, co potřebujete.","Specializujeme se na kvalitní tónování autoskel pro všechny typy vozidel bez demontáže. Používáme kvalitní fólie, které splňují požadavky vyhlášek Ministerstva dopravy a jsou opatřeny atestem s osvědčením provedené instalace.", "Používáme velkou škálu barevných různě propustných, keramických či bezpečnostních fólií."],
-
-                        "header2" => "Výhody tónování autoskel",
-
-                        "block_headers" => ["Ochrana před UV zářením", "Zvýšení soukromí", "Redukce tepla", "Snížení oslnění", "Bezpečnost"],
-
-                        "block_texts" => ["Námi používané fólie mají vysoce účinný UV filtr, který zadržuje minimálně 99% škodlivého záření.", "Zatmavená okna poskytují větší soukromí a chrání Vás a Váš majetek před zvídavými pohledy.", "Použití fólií snižuje teplotu uvnitř vozidla, což přináší větší komfort a zároveň zabraňuje přehřívání interiéru", "Fólie efektivně snižují oslnění od slunce i světlometů ostatních vozidel, což zlepšuje Váši jízdu za slunečných dní či při snížené viditelnosti.", "Bezpečnostní fólie jsou ideální pro zvýšenou ochranu skla před vysypáním i případně proti vniknutí do vozidla."],
-
+                        'header2' => "Naše služby zahrnují",
+                        "block_headers" => ["Kompletní reklamní polep", "Částečný polep", "Grafický návrh nového loga", "Konzultace a návrh designu"],
+                        "block_texts" => ["Pokryjeme vaše vozidlo kompletní reklamní grafikou, která zahrnuje logo, kontaktní informace, slogan a všechny další požadované prvky. Váš vůz bude na silnici nepřehlédnutelný.", "Preferujete-li decentnější přístup, nabízíme částečné polepy, které zvýrazní konkrétní části vašeho vozidla – boky, zadní část nebo kapotu a další.", "Potřebujete nové logo nebo chcete osvěžit stávající? Pomůžeme Vám navrhnout moderní a zapamatovatelný design, který bude ladit s celkovým designem polepu.", "Společně s vámi vytvoříme návrh designu, který bude přesně odpovídat vašim představám. Naše konzultace zahrnuje návrh celkového vzhledu vozidla včetně barev, stylu a rozmístění jednotlivých prvků."],
                     ];
                     require "../assets/services_structure.php";
                     require "../assets/services_button.php";
-
+                    
                     $service_data = [
                         "id" => "designove-polepy",
 
@@ -81,19 +77,6 @@
                     require "../assets/services_button.php";
                     
                     $service_data = [
-                        "id" => "reklamni-polepy",
-                        "header1" => "Reklamní polepy",
-
-                        "p" => ["Naše společnost nabízí špičkové služby v oblasti reklamního polepu firemních automobilů a dodávek. Potřebujete-li jednoduchý a čistý design či komplexní grafiku, díky našim službám budou Vaše vozidla vynikat na každé cestě.", "Nabízíme realizaci polepu včetně vytvoření designu nebo polep Vaší stávající reklamy.", "Vaše firemní vozidlo se stane mobilním billboardem, který propaguje vaši značku 24 hodin denně, 7 dní v týdnu. Dobře navržený polep přitahuje pozornost a zvyšuje povědomí o Vaší značce kamkoliv Vaše vozidla pojedou.", "Polep je snadno odstranitelný nebo vyměnitelný, což vám umožňuje měnit design podle potřeby bez poškození povrchu vozidla.", "Orientační ceny jednotlivých balíčků uvidíte v našem ceníku, samozřejmě vše se řeší individuálně pro Vaši spokojenost. Můžete využít i našich možností pick-up servisu či mobilních polepů, kdy polep Vašeho vozového parku zrealizujeme i přímo u Vás."],
-
-                        'header2' => "Naše služby zahrnují",
-                        "block_headers" => ["Kompletní reklamní polep", "Částečný polep", "Grafický návrh nového loga", "Konzultace a návrh designu"],
-                        "block_texts" => ["Pokryjeme vaše vozidlo kompletní reklamní grafikou, která zahrnuje logo, kontaktní informace, slogan a všechny další požadované prvky. Váš vůz bude na silnici nepřehlédnutelný.", "Preferujete-li decentnější přístup, nabízíme částečné polepy, které zvýrazní konkrétní části vašeho vozidla – boky, zadní část nebo kapotu a další.", "Potřebujete nové logo nebo chcete osvěžit stávající? Pomůžeme Vám navrhnout moderní a zapamatovatelný design, který bude ladit s celkovým designem polepu.", "Společně s vámi vytvoříme návrh designu, který bude přesně odpovídat vašim představám. Naše konzultace zahrnuje návrh celkového vzhledu vozidla včetně barev, stylu a rozmístění jednotlivých prvků."],
-                    ];
-                    require "../assets/services_structure.php";
-                    require "../assets/services_button.php";
-
-                    $service_data = [
                         "id" => "polep-interieru",
 
                         "header1" => "Polep interiéru vozidla",
@@ -117,7 +100,24 @@
                     </div>
                     <?php require "../assets/services_button.php"; ?>
 
-                    <?php require "../assets/services_button.php"; ?>
+                    <?php
+                        $service_data = [
+                            "id" => "autoskla-svetla",
+
+                            "header1" => "Tónování autoskel a světel",
+
+                            "p" => ["Hledáte způsob, jak zvýšit komfort a bezpečnost vašeho vozidla? Naše profesionální tónování autoskel je přesně to, co potřebujete.","Specializujeme se na kvalitní tónování autoskel pro všechny typy vozidel bez demontáže. Používáme kvalitní fólie, které splňují požadavky vyhlášek Ministerstva dopravy a jsou opatřeny atestem s osvědčením provedené instalace.", "Používáme velkou škálu barevných různě propustných, keramických či bezpečnostních fólií."],
+
+                            "header2" => "Výhody tónování autoskel",
+
+                            "block_headers" => ["Ochrana před UV zářením", "Zvýšení soukromí", "Redukce tepla", "Snížení oslnění", "Bezpečnost"],
+
+                            "block_texts" => ["Námi používané fólie mají vysoce účinný UV filtr, který zadržuje minimálně 99% škodlivého záření.", "Zatmavená okna poskytují větší soukromí a chrání Vás a Váš majetek před zvídavými pohledy.", "Použití fólií snižuje teplotu uvnitř vozidla, což přináší větší komfort a zároveň zabraňuje přehřívání interiéru", "Fólie efektivně snižují oslnění od slunce i světlometů ostatních vozidel, což zlepšuje Váši jízdu za slunečných dní či při snížené viditelnosti.", "Bezpečnostní fólie jsou ideální pro zvýšenou ochranu skla před vysypáním i případně proti vniknutí do vozidla."],
+
+                        ];
+                        require "../assets/services_structure.php";
+                        require "../assets/services_button.php";
+                    ?>
                 </section>
 
             </article>

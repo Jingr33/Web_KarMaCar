@@ -212,6 +212,16 @@ body {
 #dropdown-menu .dropdown-menu a:hover {
     background: var(--details-light);
 }
+#dropdown-menu h3 {
+    font-size: 1.3em;
+    color: var(--header-light);
+    text-transform: uppercase;
+    text-decoration: underline var(--details-dark);
+    text-align: left;
+    padding-top: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
 nav {
     display: none;
 }
@@ -399,6 +409,12 @@ footer .row div {
 }
 #gdpr a:hover {
     color: var(--details-light);
+}
+
+@media (min-width: 600px) {
+    #dropdown-menu .dropdown-menu li {
+        width: 35px;
+    }
 }
 
 @media (min-width: 600px) and (max-width: 830px) {

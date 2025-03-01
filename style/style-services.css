@@ -51,6 +51,45 @@ body, section, article {
     font-family: Quicksand;
     text-decoration: none;
 }
+
+#services-signpost {
+    padding: 15px;
+}
+#services-signpost .row {
+    justify-content: center;
+}
+#services-signpost col, #services-signpost .col-md-6 {
+    padding: 15px;
+}
+#services-signpost .img-border {
+    border: var(--details-light) solid 5px;
+    transition: all 0.3s ease;
+    background-color: #0000004c;
+}
+#services-signpost .img-border:hover {
+    transition: all 0.3s ease;
+    transform: scale(1.05);
+}
+#services-signpost a {
+    text-decoration: none;
+}
+#services-signpost h2 {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.7em;
+    text-decoration: none;
+    padding: 10px 20px 0 20px;
+    height: 2.5em;
+    border: none;
+    width: 100%;
+    max-width: 350px;
+}
+#services-signpost img {
+    width: 100%;
+    max-width: 350px;
+    max-height: fit-content;
+}
+
 #services {
     display: flex;
     flex-direction: column;
@@ -107,6 +146,35 @@ body, section, article {
 #services .details-underline {
     border-bottom: solid 2px var(--details-light);
     font-weight: bold;
+}
+#services ul {
+    line-height: 1.5em;
+}
+#services h4 {
+    color: var(--text-light);
+    font-size: 1.4em;
+    font-weight: bolder;
+    padding-top: 35px;
+    text-decoration: underline 2px var(--details-light);
+}
+#services .padding2em {
+    padding-left: 2.5em;
+}
+#services #href-okenni-folie {
+    padding: 0;
+    padding-left: 12px;
+    background: transparent;
+    color: var(--text-light);
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: none;
+    text-decoration: underline 2px var(--details-light);
+    margin: 0;
+    max-width: none;
+    text-align: left;
+}
+#services #href-okenni-folie:hover {
+    color: var(--details-light);
 }
 
 @media (max-width: 600px) {

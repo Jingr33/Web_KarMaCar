@@ -31,6 +31,27 @@
                 require_once "./assets/page-header.php";
                 ?>
 
+                <section id="services-signpost" class="container">
+                    <div class="row">
+                        <div class="col-auto col-md-6">
+                            <div class="img-border">
+                                <a href="/sluzby/vozidla">
+                                    <h2>Vozidla</h2>
+                                    <img src="./pictures/signpost_vehicles.png" alt="Služby vozidla – ikona">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-auto col-md-6">
+                            <div class="img-border">
+                                <a href="/sluzby/interiery">
+                                    <h2>Domácnosti a provozovny</h2>
+                                    <img src="./pictures/signpost_interiors.png" alt="Služby interiéry – ikona">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
             </article>
 
             <?php // footer
