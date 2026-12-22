@@ -3,9 +3,12 @@
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
-require 'vendor/PHPMailer/src/Exception.php';
-require 'vendor/PHPMailer/src/PHPMailer.php';
-require 'vendor/PHPMailer/src/SMTP.php';
+require __DIR__ . '/vendor/PHPMailer/src/Exception.php';
+require __DIR__ . '/vendor/PHPMailer/src/PHPMailer.php';
+require __DIR__ . '/vendor/PHPMailer/src/SMTP.php';
+require __DIR__ . '/src/env.php';
+
+load_env_file(__DIR__ . '/.env');
 
 $name = "";
 $email = "";
@@ -26,22 +29,36 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $message_class = "mail-error";
     }
     if($error === "") {
+        $smtpHost     = env('SMTP_HOST');
+        $smtpPort     = env('SMTP_PORT');
+        $smtpUsername = env('SMTP_USERNAME');
+        $smtpPassword = env('SMTP_PASSWORD');
+        $smtpFrom     = env('SMTP_FROM');
+        $smtpTo       = env('SMTP_TO');
+
+        if ($smtpHost === '' || $smtpPort === '' || $smtpUsername === '' || $smtpPassword === '' || $smtpFrom === '' || $smtpTo === '') {
+            error_log('Contact form: missing SMTP configuration in .env');
+            $error = "Zprávu se nepodařilo odeslat. Prosím, zkuste to později.";
+            $message_class = "mail-error";
+        }
+    }
+    if($error === "") {
         $mail = new PHPMailer(true);
 
         try {
-            $mail->isSMTP();                                
-            $mail->Host       = 'smtp.gmail.com';         
-            $mail->SMTPAuth   = true;                       
-            $mail->Username   = 'karmacarcz@gmail.com';         
-            $mail->Password   = 'gslbxqjvlhcfeaey';                   
+            $mail->isSMTP();
+            $mail->Host       = $smtpHost;
+            $mail->SMTPAuth   = true;
+            $mail->Username   = $smtpUsername;
+            $mail->Password   = $smtpPassword;
             $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
-            $mail->Port       = 587;
+            $mail->Port       = (int) $smtpPort;
             
             $mail->CharSet = "UTF-8";
             $mail->Encoding = "base64";
         
-            $mail->setFrom("karmacarcz@gmail.com");
-            $mail->addAddress("karmacarcz@gmail.com");
+            $mail->setFrom($smtpFrom);
+            $mail->addAddress($smtpTo);
             $mail->Subject = 'Zpráva z kontaktního formuláře karmacar.cz';
             $mail->Body    = "Jméno: {$name}\nEmail: {$email}\nTelefon: {$tel}\n\n{$message}\n\nEmail poslán z kontaktního formuláře na karmacar.cz.";
         
@@ -49,7 +66,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             $successful_send = "Zpráva byla úspěšně odeslána.";
             $message_class = "mail-success";
         } catch (Exception $e) {
-            echo "Zpráva nebyla odeslána: ", $mail->ErrorInfo;
+            error_log('Contact form: ' . $mail->ErrorInfo);
+            $error = "Zprávu se nepodařilo odeslat. Prosím, zkuste to později.";
             $message_class = "mail-error";
         }
     }
